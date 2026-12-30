@@ -1,0 +1,28 @@
+# Виртуальное окружение
+.venv/
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+
+# Секреты и токены
+.env
+.env.*
+!.env.example
+
+# Кэш тестов
+.pytest_cache/
+
+# Локальные файлы IDE
+.vscode/
+
+#База данных
+data/
+*.sqlite*
+*.db
+*.xlsx
+*.csv
+*.pem
+*.key
+*.log
+*.json

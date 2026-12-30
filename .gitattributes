@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.service text eol=lf
+deploy/hermes/udc text eol=lf
+tests/fixtures/*.json text eol=lf
+docs/benchmarks/*.json text eol=lf
